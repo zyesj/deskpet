@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>桌宠设置</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body class="settings-body">
+    <main class="settings-shell">
+      <header class="settings-header">
+        <div>
+          <p class="eyebrow">本地桌宠</p>
+          <h1>桌宠设置</h1>
+        </div>
+        <button id="preview-say" type="button">预览提醒</button>
+      </header>
+
+      <section class="panel">
+        <h2>宠物资料</h2>
+        <div class="grid">
+          <label>名字 <input id="pet-name" type="text"></label>
+          <label>品种/种类 <input id="pet-species" type="text"></label>
+          <label>语气
+            <select id="pet-personality">
+              <option value="cute">可爱</option>
+              <option value="sarcastic">毒舌</option>
+              <option value="quiet">安静</option>
+              <option value="encouraging">鼓励型</option>
+            </select>
+          </label>
+          <label>当前动作
+            <select id="pet-action"></select>
+          </label>
+        </div>
+        <div class="intimacy-card">
+          <div>
+            <span class="metric-label">亲密度</span>
+            <strong id="intimacy-value">20</strong>
+          </div>
+          <div class="intimacy-track">
+            <span id="intimacy-fill"></span>
+          </div>
+          <span id="intimacy-title" class="metric-note">刚认识</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>本地素材</h2>
+        <div class="media-actions">
+          <button id="upload-photos" type="button">上传照片</button>
+          <button id="upload-videos" type="button">上传动作视频</button>
+        </div>
+        <div class="media-grid">
+          <div>
+            <h3>照片</h3>
+            <ul id="photo-list" class="file-list"></ul>
+          </div>
+          <div>
+            <h3>视频</h3>
+            <ul id="video-list" class="file-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-title-row">
+          <h2>动作管理</h2>
+          <button id="add-action" type="button">新增动作</button>
+        </div>
+        <div id="action-list" class="action-list"></div>
+      </section>
+
+      <section class="panel">
+        <h2>外观</h2>
+        <div class="grid">
+          <label>大小 <input id="scale" type="range" min="0.6" max="1.6" step="0.05"></label>
+          <label>透明度 <input id="opacity" type="range" min="0.35" max="1" step="0.05"></label>
+          <label>动画速度 <input id="speed" type="range" min="0.5" max="2" step="0.1"></label>
+          <label>全局音量 <input id="volume" type="range" min="0" max="1" step="0.05"></label>
+          <label class="check"><input id="video-muted" type="checkbox"> 视频默认静音</label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>提醒</h2>
+        <div class="grid">
+          <label>工作提醒分钟 <input id="work-minutes" type="number" min="1"></label>
+          <label>工作提醒动作 <select id="work-action"></select></label>
+          <label>休息提醒分钟 <input id="break-minutes" type="number" min="1"></label>
+          <label>休息提醒动作 <select id="break-action"></select></label>
+          <label>喝水提醒分钟 <input id="water-minutes" type="number" min="1"></label>
+          <label>喝水提醒动作 <select id="water-action"></select></label>
+          <label class="check"><input id="sound-enabled" type="checkbox"> 开启声音</label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>语音控制</h2>
+        <div class="grid">
+          <label class="check"><input id="voice-enabled" type="checkbox"> 开启语音控制</label>
+          <label>宠物名字 <input id="voice-wake-name" type="text"></label>
+          <label>按住说话键 <input id="voice-hold-key" type="text" maxlength="1"></label>
+          <label>叫名字后的回应动作 <select id="voice-response-action"></select></label>
+          <label>回应后回到动作 <select id="voice-return-action"></select></label>
+          <label>回应持续秒数 <input id="voice-response-seconds" type="number" min="1" max="30"></label>
+        </div>
+        <pre id="voice-debug-log" class="debug-log">还没有语音日志</pre>
+      </section>
+
+      <section class="panel">
+        <h2>桌面行为</h2>
+        <div class="grid">
+          <label class="check"><input id="always-on-top" type="checkbox"> 置顶悬浮</label>
+          <label class="check"><input id="launch-at-login" type="checkbox"> 开机自启动</label>
+        </div>
+      </section>
+    </main>
+    <script src="./settings.js"></script>
+  </body>
+</html>

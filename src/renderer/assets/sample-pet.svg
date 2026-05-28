@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" role="img" aria-label="Sample desktop pet">
+  <defs>
+    <linearGradient id="fur" x1="45" x2="170" y1="35" y2="215" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5d68e"/>
+      <stop offset="1" stop-color="#d99755"/>
+    </linearGradient>
+  </defs>
+  <path d="M57 93c-11-30-1-58 14-69 9 14 17 26 22 42 12-5 28-5 40 0 6-16 14-28 23-42 15 11 25 39 14 69 17 17 26 42 26 69 0 47-36 74-84 74s-84-27-84-74c0-27 10-52 29-69Z" fill="url(#fur)" stroke="#5f3f2a" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M70 38c-7 16-7 30 1 46M152 38c7 16 7 30-1 46" fill="none" stroke="#fff1c9" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="83" cy="127" rx="11" ry="14" fill="#2a2526"/>
+  <ellipse cx="139" cy="127" rx="11" ry="14" fill="#2a2526"/>
+  <circle cx="87" cy="122" r="4" fill="#fff"/>
+  <circle cx="143" cy="122" r="4" fill="#fff"/>
+  <path d="M111 144c8 0 13 4 13 9 0 6-6 10-13 10s-13-4-13-10c0-5 5-9 13-9Z" fill="#6e3d3c"/>
+  <path d="M88 172c12 13 35 13 47 0" fill="none" stroke="#6e3d3c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M50 145c-16 0-27-8-34-18M52 164c-17 3-31-1-42-10M169 145c16 0 27-8 34-18M167 164c17 3 31-1 42-10" fill="none" stroke="#5f3f2a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M74 213c-1 15-11 22-24 16-10-5-10-19 2-24" fill="#d99755" stroke="#5f3f2a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M147 213c1 15 11 22 24 16 10-5 10-19-2-24" fill="#d99755" stroke="#5f3f2a" stroke-width="7" stroke-linecap="round"/>
+</svg>
